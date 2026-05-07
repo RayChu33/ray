@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>水瓶跳跃</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="game-card">
+      <div class="topbar">
+        <div>
+          <h1>水瓶跳跃</h1>
+          <p>长按蓄力，松开向上跳，落到移动平台上继续挑战。</p>
+        </div>
+        <div class="score-panel">
+          <span>分数</span>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+
+      <canvas id="game" width="420" height="720" aria-label="水瓶跳跃游戏画布"></canvas>
+
+      <div class="controls">
+        <div class="power-wrap">
+          <span>蓄力</span>
+          <div class="power-track"><div id="powerFill"></div></div>
+        </div>
+        <button id="restartBtn" type="button">重新开始</button>
+      </div>
+
+      <p class="hint">操作：鼠标左键 / 触屏长按蓄力，松开起跳。</p>
+    </section>
+  </main>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
